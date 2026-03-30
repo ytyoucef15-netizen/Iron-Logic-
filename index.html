@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AHMAD | PERFOMANCE HUB</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+
+    <nav>
+        <div class="logo">AHMAD<span>.FIT</span></div>
+        <div class="nav-links">
+            <a href="#calc">Analyze</a>
+            <a href="#meals">Nutrition</a>
+            <a href="#train">Training</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="hero">
+            <h1 id="quote">DISCIPLINE OVER MOTIVATION.</h1>
+            <p class="subtitle">Scientific approach to elite performance.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="calc" class="main-card">
+            <div class="card-header">
+                <h3>01. BIOMETRIC ANALYSIS</h3>
+                <p>Calculate your maintenance, cutting, and bulking calories.</p>
+            </div>
+            <div class="input-grid">
+                <input type="number" id="weight" placeholder="Weight (kg)">
+                <input type="number" id="height" placeholder="Height (cm)">
+                <input type="number" id="age" placeholder="Age">
+                <select id="gender">
+                    <option value="1">Male</option>
+                    <option value="0.9">Female</option>
+                </select>
+                <button onclick="calculateMetrics()" class="btn-primary">Analyze Body</button>
+            </div>
+            <div id="results" class="results-grid" style="display: none;">
+                <div class="res-box"><span>Maintenance</span><h4 id="maint-val">0</h4></div>
+                <div class="res-box accent-cut"><span>Cutting (-500)</span><h4 id="cut-val">0</h4></div>
+                <div class="res-box accent-bulk"><span>Bulking (+500)</span><h4 id="bulk-val">0</h4></div>
+            </div>
+        </section>
+
+        <section id="meals" class="main-card">
+            <div class="card-header">
+                <h3>02. NUTRITION ENGINE</h3>
+                <p>Track every meal and monitor your daily progress.</p>
+            </div>
+            <div class="progress-wrapper">
+                <div class="progress-info">
+                    <span>Consumed: <b id="consumed-val">0</b> kcal</span>
+                    <span>Target: <b id="target-display">2500</b> kcal</span>
+                </div>
+                <div class="progress-bg"><div id="bar" class="progress-fill"></div></div>
+            </div>
+            <div class="meal-inputs">
+                <input type="text" id="meal-name" placeholder="What are you cooking?">
+                <input type="number" id="meal-cal" placeholder="Kcal">
+                <button onclick="addMeal()" class="btn-add">+</button>
+            </div>
+            <ul id="meal-list" class="modern-list"></ul>
+        </section>
+
+        <section id="train" class="main-card">
+            <div class="card-header">
+                <h3>03. TRAINING ARCHITECTURE</h3>
+                <p>Choose your split and master the technique.</p>
+            </div>
+            <div class="split-grid">
+                <div class="split-card">
+                    <h4>PUSH PULL LEGS</h4>
+                    <p>Ideal for 6 days/week frequency.</p>
+                    <a href="https://youtube.com" class="btn-outline">View Exercises</a>
+                </div>
+                <div class="split-card">
+                    <h4>ARNOLD SPLIT</h4>
+                    <p>The classic Chest/Back combo for mass.</p>
+                    <a href="https://youtube.com" class="btn-outline">View Exercises</a>
+                </div>
+                <div class="split-card highlight">
+                    <h4>SCIENTIFIC TIP</h4>
+                    <p id="sci-tip">Mechanical tension is the primary driver of hypertrophy.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
